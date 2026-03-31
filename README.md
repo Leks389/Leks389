@@ -2,7 +2,7 @@
 
 I'm a fullstack programmer who creates different websites and apps.
 
-In my project I most often use Java/Spring boot/C++ for backend and React/Next.js for frontend, but also worked with Python/Go and Vue.
+In my project I most often use Java/Spring boot for backend and React/Next.js for frontend, but also worked with Python/Go and Vue.
 
 <!--
 **Leks389/Leks389** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
